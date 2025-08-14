@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background: #fce9e9;
+            
+            
+            
+        }
+
+        .contact {
+            position: relative; 
+            max-width: 800px; 
+            width: 100%;
+            margin-top: 50px;
+        }
+
+        .contact img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 15px;
+            
+        }
+
+        .bottom-left {
+            position: absolute;
+            bottom: 15px;
+            left: 15px;
+            background: rgba(255, 255, 255, 0.6); 
+            padding: 8px 12px;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+        .contact-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+
+.contact-content {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 250px;
+}
+
+.contact-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.contact-form textarea {
+  resize: none;
+}
+
+.captcha-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.captcha-box img {
+  width: 48px;
+  height: 48px;
+}
+
+button {
+  padding: 12px;
+  background-color: #7b1563;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #5c104a;
+}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <section class="contact">
+        <img src="images/meditation_853x480.jpg-min.jpg" alt="meditation">
+        <div class="bottom-left">
+            "Reach out – we're here to help you find your inner peace".
+        </div>
+    </section>
+    <section class="contact-container">
+    <h1>Contact DEE PLUS</h1>
+
+    <div class="contact-content">
+      
+      <div class="contact-info">
+        <p><strong>Address:</strong><br>
+        6, Hethendran Street,<br>
+        Kongu Nagar,<br>
+        Karur - 26</p>
+
+        <p><strong>Mobile No:</strong><br>+9532 32556</p>
+        <p><strong>E-Mail Id:</strong><br>deepluswell@gmail.com</p>
+
+        <p><strong>General Enquirers</strong><br>
+        Got a general question?<br>
+        Please use this Contact Form to reach out to us.</p>
+
+        <p><strong>Feedback</strong><br>
+        Do you have something to say about<br>
+        The Guided Meditation Site? Feel free to<br>
+        give us your feedback via this Contact Form.</p>
+
+        <p><strong>Opening Time</strong><br>
+        Monday - Sunday<br>
+        9.00 AM To 9.00PM</p>
+      </div>
+
+      
+      <form class="contact-form">
+        <input type="text" placeholder="Name" required>
+        <input type="text" placeholder="Mobile No" required>
+        <input type="email" placeholder="E-Mail" required>
+        <textarea placeholder="Message" rows="5"></textarea>
+        
+        <div class="captcha-box">
+          <input type="checkbox" id="not-robot">
+          <label for="not-robot">I am Not Robot</label>
+          <img src="https://www.gstatic.com/recaptcha/api2/logo_48.png" alt="reCAPTCHA">
+        </div>
+
+        <button type="submit">Contact Us</button>
+      </form>
+    </div>
+  </section>
+
+    <div id="footer-placeholder"></div>
+    <script src="script.js"></script>
+</body>
+</html>
